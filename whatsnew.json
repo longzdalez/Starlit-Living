@@ -1,0 +1,12 @@
+{
+  "releases": [
+    {
+      "id": "2026-12-04-a",
+      "date": "4 December 2026",
+      "title": "News in the app",
+      "items": [
+        { "icon": "🔔", "title": "What's new", "text": "Whenever a new feature or change arrives, a note like this will pop up to tell you what it is." }
+      ]
+    }
+  ]
+}

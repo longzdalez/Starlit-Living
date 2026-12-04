@@ -1,8 +1,8 @@
 // Starlit Living service worker: makes the app work offline.
 // Change the number in CACHE every time any file changes, so phones pick up the new version.
-const CACHE = 'sl-v5';
+const CACHE = 'sl-v6';
 const FILES = [
-  './', 'index.html', 'img/style-v3%202.css', 'img/style-v5-extra.css', 'teal-v1.css', 'img/app-v6.js', 'img/about-v1.js', 'img/folders-v1.js', 'img/extras-v1.js', 'img/reminders-v1.js', 'img/day-v1.js', 'img/colours-v1.js', 'path-v1.js', 'manifest.json', 'site.json', 'quotes.json', 'reels.json', 'links.json', 'guides/guides.json',
+  './', 'index.html', 'img/style-v3%202.css', 'img/style-v5-extra.css', 'teal-v1.css', 'img/app-v6.js', 'img/about-v1.js', 'img/folders-v1.js', 'img/extras-v1.js', 'img/reminders-v1.js', 'img/day-v1.js', 'img/colours-v1.js', 'path-v1.js', 'manifest.json', 'whatsnew-v1.js', 'site.json', 'quotes.json', 'reels.json', 'links.json', 'guides/guides.json',
   'img/logo.svg', 'img/icon-192%20(1).png', 'img/icon-512%20(1).png', 'img/icon-maskable.png', 'img/apple-touch-icon%20(1).png',
 ];
 
